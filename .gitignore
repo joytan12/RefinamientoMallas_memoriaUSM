@@ -1,0 +1,15 @@
+# Mallas generadas por las ejecuciones (~6 GB en total).
+# GitHub rechaza archivos de mas de 100 MB; estas salidas se regeneran
+# con "make" y ejecutando el binario correspondiente (ver README.md).
+output/
+*.vtk
+*.oct
+
+# Archivos de compilación (se regeneran con make)
+build/
+*/build/
+*.o
+/octree
+cpu_single/octree_cpu
+cpu_multi/octree_cpu_mt
+vtk_refinement_analyzer/vtk_refinement_analyzer
